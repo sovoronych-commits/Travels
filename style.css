@@ -1,0 +1,290 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #f4f4f4;
+}
+/* ===== HEADER ===== */
+.head {
+  display: flex;
+  justify-content: space-between; /* вирівнювання по ширині з проміжками між елементами */
+  align-items: center;            /* по центру по вертикалі */
+  background-color: #333;         /* колір фону шапки */
+  color: #fff;                    /* колір тексту */
+  padding: 20px 0;                /* внутрішній відступ зверху і знизу 20px, зліва і справа 0 */
+}
+
+/* Логотип */
+.logo {
+  width: 50px; /* ширина логотипу */
+}
+
+
+/* ===== MENU ===== */
+.menu-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-item {
+  display: inline;
+  margin: 0 15px;
+}
+
+.menu-item-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.menu-item-link:hover {
+  color: #ff6f61;
+}
+
+/* ===== MAIN SECTION ===== */
+.section-main-title {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #fff;
+  font-family: "Lora", serif;
+  font-size: 55px;
+  font-weight: 700;
+}
+
+.section-main-subtitle {
+  margin-bottom: 40px;
+  color: #fff;
+  font-size: 22px;
+}
+
+.section-main-button {
+  background-color: #8fbc8f;
+  border: none;
+  border-radius: 25px;
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 12px 30px;
+  cursor: pointer;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background: url('heroback.jpg') no-repeat center center / cover;
+
+  height: 100vh;
+  color: white;
+}
+.hero-info {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 30px;
+  width: 720px;
+}
+
+.hero-title {
+  font-size: 64px;
+  margin: 0;
+}
+
+.hero-text {
+  font-size: 24px;
+  margin: 20px 0;
+}
+/* ===== INTRO ===== */
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.intro-title {
+  font-size: 40px;
+  color: #333;
+  margin-top: 20px;
+}
+
+/* ===== CARD ===== */
+.card {
+  display: flex;
+  margin: 20px 0;
+  padding: 20px;
+  width: 900px;
+  background-color: #fff;
+  border-radius: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.card-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 30px;
+  margin-right: 20px;
+}
+
+.card-content {
+  text-align: left;
+}
+
+.card-title {
+  margin-top: 0;
+  color: #0073e6;
+}
+
+.card-list {
+  padding: 0;
+  list-style: none;
+}
+
+.card-list-item {
+  margin: 30px 0;
+  font-size: 20px;
+}
+.footer {
+  padding: 5px 0;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+
+
+/* ===== DESTINATIONS ===== */
+/* Використовуємо ті ж стилі, що і для intro */
+.destinations, .intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px; /* внутрішні відступи: 50px зверху/знизу, 20px з боків */
+}
+
+/* Заголовок секції */
+.destinations-title {
+  font-size: 40px;     /* той же розмір, що і intro-title */
+  color: #333;         
+  margin-top: 20px;    /* зовнішній відступ зверху */
+}
+
+/* Контейнер карток */
+.destinations-container {
+  display: flex;                  /* flex-контейнер */
+  justify-content: space-between; /* вирівнювання з проміжками між картками */
+  flex-wrap: wrap;                /* перенос елементів на новий рядок при нестачі місця */
+  width: 100%;                    
+  max-width: 1200px;             /* максимальна ширина контейнера */
+  margin-top: 30px;
+}
+
+/* Окрема картка напрямку */
+.destination {
+  margin: 15px;                       /* зовнішні відступи */
+  padding: 20px;                       /* внутрішні відступи */
+  background-color: #fff;              /* білий фон */
+  border-radius: 30px;                 /* заокруглення рамки */
+  width: 30%;                           /* ширина блоку */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* тінь блоку */
+  transition: box-shadow 0.3s ease;    /* плавна анімація при hover */
+}
+
+/* Hover ефект для картки */
+.destination:hover {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Зображення у картці */
+.destination-img {
+  width: 100%;        /* ширина на всю картку */
+  border-radius: 30px; /* заокруглення відповідно до картки */
+  margin-bottom: 15px; /* відступ між зображенням та текстом */
+}
+
+/* Текст усередині картки */
+.destination-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 10px 0 5px 0;
+}
+
+.destination-text {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.5;
+}
+
+
+
+
+
+/* ===== CONTACT ===== */
+/* Використовуємо ті ж стилі, що і для intro */
+.contact, .intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px; /* внутрішні відступи: 50px зверху/знизу, 20px з боків */
+}
+
+/* Заголовок секції */
+.contact-title {
+  font-size: 40px; /* ті ж стилі, що intro-title */
+  color: #333;
+  margin-top: 20px;
+}
+
+/* ===== FORM ===== */
+.form {
+  background-color: #fff;                  /* білий фон */
+  padding: 30px;                           /* внутрішні відступи */
+  border-radius: 30px;                     /* заокруглення */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);  /* тінь */
+  max-width: 800px;                        /* максимальна ширина форми */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Мітки */
+.form-label {
+  display: block;          /* блочний елемент */
+  font-weight: 600;        /* напівжирний шрифт */
+  margin: 30px 0 5px 0;    /* зовнішні відступи: 30px зверху, 5px знизу, 0 з боків */
+}
+
+/* Поля вводу та textarea */
+.form-input,
+.form-textarea {
+  width: 100%;                   /* ширина на всю форму */
+  margin-bottom: 30px;           /* зовнішній відступ знизу */
+  padding: 10px;                  /* внутрішні відступи */
+  border: 1px solid #ccc;         /* рамка */
+  border-radius: 5px;             /* заокруглення */
+  font-size: 16px;                /* розмір тексту */
+  box-sizing: border-box;
+}
+
+/* Кнопка відправки */
+.form-button {
+  padding: 10px 20px;             /* внутрішні відступи: 10px зверху/знизу, 20px з боків */
+  border: none;                    /* без рамки */
+  border-radius: 5px;              /* заокруглення */
+  background-color: #ff6f61;       /* колір фону */
+  color: #fff;                      /* колір тексту */
+  font-size: 16px;                  /* розмір тексту */
+  cursor: pointer;                  /* курсор при наведенні */
+  transition: background-color 0.3s ease; /* плавна анімація hover */
+}
+
+/* Hover ефект для кнопки */
+.form-button:hover {
+  background-color: #e55a50;
+}
